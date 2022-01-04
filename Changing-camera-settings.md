@@ -1,6 +1,4 @@
-# <DRAFT state>
-
-## Example: Change recording type of a camera
+## Example: Change recording type of a camera (DRAFT)
 
 In order to address the right camera, the ID of the device is needed.
 We use the HTTP request node for that with:
