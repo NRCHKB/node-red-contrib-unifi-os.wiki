@@ -6,4 +6,4 @@ If you'd like help building a wiki page, start a new [Discussion](https://github
 
 ### Current Pages
 
-* Changing camera settings
+* [Changing camera settings](https://github.com/NRCHKB/node-red-contrib-unifi-os/wiki/Changing-camera-settings)
